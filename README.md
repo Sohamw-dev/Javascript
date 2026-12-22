@@ -1,3 +1,3 @@
-# Javascript Programming langauge
-#learning from the most well knows chai with code - and developing my skills in javascript and improving the skills 
+# Javascript 
+Learning the javascript and increasing the experience in programming language journey 
 
