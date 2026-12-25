@@ -4,7 +4,7 @@
 //For example, imagine you have a box containing your name.
 //- Box name = name
 //- Box value = "Soham"
-
+//Example-
 //let name = "soham";
 //console.log(name)
 
@@ -20,6 +20,7 @@
 //Let's understand each.
 
 //Write your answers
+
 //Task 1: Print your full name using console.log().
  
 let name = "rohan nanda"
@@ -33,18 +34,18 @@ console.log(collegeName);
 console.log(typeof collegeName); // typeof is used for the determination of the type of the variables 
 
 
-//Create a variable marks = 60. Then update marks to 80 and print it.
+// Task 3: Create a variable marks = 60. Then update marks to 80 and print it.
 let marksStudent = 200;
 marksStudent = 300;
 console.log(marksStudent);
 marksStudent = 300;
 
-//Create a variable age = 20 using var and print it.
+// Task 4: Create a variable age = 20 using var and print it.
 
 var Number = 20
 console.log(Number);
 
-//lecture 
+// Chai code Practice lecture 
 const accountId = 144553
 let accountEmail ="hitesh@gmail.com"
 var accountPassword ="123456"
