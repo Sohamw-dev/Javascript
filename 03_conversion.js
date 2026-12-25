@@ -181,3 +181,11 @@ let age = 20;
 let hasID = true;
 console.log(age >= 18 && hasID);
 
+
+//Values
+let x = 5;
+console.log(x++); // increases 
+
+
+let x = 5;
+console.log(++x); // Decreases
